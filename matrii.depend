@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1777483453 source:c:\mycode\matrii\main.cpp
+	<iostream>
+	<iostream>
+	<fstream>
+	"soluti.h"
+
+1776880477 c:\mycode\matrii\algoritmimatrici.h
+	<iostream>
+	<fstream>
+
+1777479284 c:\mycode\matrii\soluti.h
+	<iostream>
+	<fstream>
+
